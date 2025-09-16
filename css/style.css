@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+    color: #333;
+    line-height: 2.5;
+    background:#8b847c
+}
+header{
+    text-align: center;
+    padding: 2rem;
+    background: linear-gradient(90deg, #b45f4ed3,#af69af,#7b2ff7);
+    coloe:white;
+}
+
